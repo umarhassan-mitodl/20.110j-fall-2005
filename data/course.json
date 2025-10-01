@@ -1,0 +1,61 @@
+{
+  "term": "Fall",
+  "year": "2005",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Science",
+      "Physics",
+      "Thermodynamics"
+    ],
+    [
+      "Engineering",
+      "Biological Engineering",
+      "Biomaterials"
+    ],
+    [
+      "Science",
+      "Chemistry",
+      "Physical Chemistry"
+    ]
+  ],
+  "legacy_uid": "7f344898-ccc5-faab-5f54-ead4063b76ee",
+  "instructors": {
+    "content": [
+      "d4335bd3-1f45-8130-2bbc-d3a2006fbf93",
+      "9057b941-925d-a59f-9684-1d173d70ff00",
+      "655e8765-291b-5ab0-0536-4bf5a60ec21d",
+      "3bb00750-4104-95e3-58ad-6f8d7504e607"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "5e3823ed-b0ed-118f-8fbd-4d5ed960a079",
+    "website": "20-110j-thermodynamics-of-biomolecular-systems-fall-2005"
+  },
+  "course_title": "Thermodynamics of Biomolecular Systems",
+  "hide_download": true,
+  "course_description": "This subject deals primarily with equilibrium properties of macroscopic and microscopic systems, basic thermodynamics, chemical equilibrium of reactions in gas and solution phase, and macromolecular interactions.\n",
+  "department_numbers": [
+    "20",
+    "5",
+    "2"
+  ],
+  "extra_course_numbers": "5.601J,2.772J",
+  "primary_course_number": "20.110J",
+  "course_image_thumbnail": {
+    "content": "2227b0d9-aaec-57c3-091c-bf50f70d970d",
+    "website": "20-110j-thermodynamics-of-biomolecular-systems-fall-2005"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Lecture Notes",
+    "Problem Sets"
+  ],
+  "site_uid": "0cef14c6-d64a-4657-b2fe-4e26dcd9fe52",
+  "site_short_id": "20.110j-fall-2005",
+  "site_url_path": "courses/20-110j-thermodynamics-of-biomolecular-systems-fall-2005",
+  "title": "Course Metadata"
+}
