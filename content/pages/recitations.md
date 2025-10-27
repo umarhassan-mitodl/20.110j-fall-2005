@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides information about the recitations required for
   each topic, along with the recitation problem files.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Recitations
 ocw_type: CourseSection
